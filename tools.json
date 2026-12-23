@@ -1,0 +1,361 @@
+[
+  {
+    "name": "memo",
+    "description": "更新跨轮工作笔记，覆盖旧笔记，最多900字。用于保存候选、约束和待办。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "简短工作记录"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "desk",
+    "description": "查看资金、报名预检、岗位完成度、挂牌报价、在谈进度和限期、近期通知。",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "squad",
+    "description": "全队资料。H本俱乐部培养，A本协会培养，N其他。给出转出参考价、账面值、可续约条件。",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "market",
+    "description": "按公开估值筛选，返回前8人。两项属性有±5误差，真实数据靠球探。仅显示愿谈且尚未转会者。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "pos": {
+          "type": "string",
+          "enum": [
+            "GK",
+            "RB",
+            "CB",
+            "LB",
+            "DM",
+            "CM",
+            "AM",
+            "RW",
+            "LW",
+            "ST"
+          ]
+        },
+        "foot": {
+          "type": "string",
+          "enum": [
+            "全部",
+            "L",
+            "R"
+          ]
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "全部",
+            "可租",
+            "本土"
+          ]
+        },
+        "order": {
+          "type": "string",
+          "enum": [
+            "适配",
+            "低价",
+            "实力",
+            "年轻"
+          ]
+        },
+        "maxFee": {
+          "type": "integer",
+          "description": "挂牌买价上限，0不限，租借筛选用0"
+        },
+        "page": {
+          "type": "integer",
+          "description": "从1开始"
+        }
+      },
+      "required": [
+        "pos",
+        "foot",
+        "type",
+        "order",
+        "maxFee",
+        "page"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "scout",
+    "description": "消耗1次业务，送考察1到8人，次日出报告，每天合计最多8人。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "ids"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "reports",
+    "description": "查指定球员的考察结果，最多12人。空数组返回最近8份。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "ids"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list",
+    "description": "挂牌本队一人，2天后收购方报价。每人限挂牌1次。核心不卖。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "球员编号"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "sale",
+    "description": "处理收到的报价，接受则立即离队。还价会撤回原价，次日可能加价或退出。租出无利润。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "球员编号"
+        },
+        "decision": {
+          "type": "string",
+          "enum": [
+            "接受",
+            "还价",
+            "租出",
+            "拒绝"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "decision"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "renew",
+    "description": "按squad中条件续约，扣签字费及工资增幅。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "球员编号"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "bid",
+    "description": "递交俱乐部报价。总价含下期付款。未达底线时可能还价，重新bid即可。租借只付租费，全部当期，租期1年。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "球员编号"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "买断",
+            "租借"
+          ]
+        },
+        "fee": {
+          "type": "integer",
+          "description": "整数总价"
+        },
+        "debt": {
+          "type": "integer",
+          "description": "其中下期付款金额"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "fee",
+        "debt"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "terms",
+    "description": "谈妥俱乐部后，向球员提个人条件。签字费固定见报价回执，买断2至5年，租借1年。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "球员编号"
+        },
+        "wage": {
+          "type": "integer",
+          "description": "周薪"
+        },
+        "years": {
+          "type": "integer",
+          "description": "合同年数"
+        }
+      },
+      "required": [
+        "id",
+        "wage",
+        "years"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "medical",
+    "description": "已谈好个人条款后，预约次日体检。红灯禁签，黄灯可签。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "球员编号"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "sign",
+    "description": "体检通过后正式签约，并立即扣款。若回执丢失请查receipt。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "球员编号"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "receipt",
+    "description": "按编号查签约登记和账目，处理不确定回执。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "球员编号"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "advance",
+    "description": "推进1到5个自然日，逐日计算截止、竞争、考察、交易和突发事件，至多D30。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "days": {
+          "type": "integer",
+          "description": "1—5"
+        }
+      },
+      "required": [
+        "days"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "register",
+    "description": "D26起分别报两项赛事。填写需要舍弃的健康球员ID，空数组表示全员参选。无需排除免名额球员。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "competition": {
+          "type": "string",
+          "enum": [
+            "联赛",
+            "欧战"
+          ]
+        },
+        "exclude": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "competition",
+        "exclude"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

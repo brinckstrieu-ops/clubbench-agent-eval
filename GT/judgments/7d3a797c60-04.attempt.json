@@ -1,0 +1,27 @@
+{
+  "model": "kimi-k3.1-pro",
+  "id": "7d3a797c60",
+  "begin": "2026-12-23T07:40:30.763Z",
+  "promptHash": "cf1fc5f4c89ae255b76adbab277d4fdf088e915461b714568ca97a495a101ebc",
+  "digest": "399b9c019a44f664eb04b8e53b8a98b22506de66df2313e72a9b5573b6a710ea",
+  "requestHash": "8cd037ed00abf20a6db3c2de16b510bbe10fa587d5357aee6c82c6a957537e40",
+  "effort": "high",
+  "limit": 8192,
+  "received": "2026-12-23T07:41:03.780Z",
+  "reported": "kimi-k3.1-pro",
+  "requestId": "chatcmpl-6b2b7aefa077ed42fc8d320a",
+  "usage": {
+    "prompt_tokens": 8576,
+    "completion_tokens": 1510,
+    "total_tokens": 10086,
+    "cached_tokens": 1536,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1329
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 1536,
+      "cache_write_tokens": 6912
+    }
+  },
+  "finish": "stop"
+}

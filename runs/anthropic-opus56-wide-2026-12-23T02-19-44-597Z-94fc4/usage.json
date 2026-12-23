@@ -1,0 +1,495 @@
+[
+  {
+    "request": 1,
+    "begin": "2026-12-23T02:19:44.643Z",
+    "received": "2026-12-23T02:19:51.701Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 4038,
+    "output": 670,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 4708,
+    "stop": "tool_use"
+  },
+  {
+    "request": 2,
+    "begin": "2026-12-23T02:19:51.730Z",
+    "received": "2026-12-23T02:20:10.819Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 7091,
+    "output": 1991,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 9082,
+    "stop": "tool_use"
+  },
+  {
+    "request": 3,
+    "begin": "2026-12-23T02:20:10.829Z",
+    "received": "2026-12-23T02:20:14.678Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 8746,
+    "output": 113,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 8859,
+    "stop": "tool_use"
+  },
+  {
+    "request": 4,
+    "begin": "2026-12-23T02:20:14.690Z",
+    "received": "2026-12-23T02:20:28.618Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 8970,
+    "output": 1335,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 10305,
+    "stop": "tool_use"
+  },
+  {
+    "request": 5,
+    "begin": "2026-12-23T02:20:28.625Z",
+    "received": "2026-12-23T02:20:36.547Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 7536,
+    "output": 676,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 8212,
+    "stop": "tool_use"
+  },
+  {
+    "request": 6,
+    "begin": "2026-12-23T02:20:36.552Z",
+    "received": "2026-12-23T02:20:43.078Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 7417,
+    "output": 460,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 7877,
+    "stop": "tool_use"
+  },
+  {
+    "request": 7,
+    "begin": "2026-12-23T02:20:43.084Z",
+    "received": "2026-12-23T02:20:59.857Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 9530,
+    "output": 1795,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 11325,
+    "stop": "tool_use"
+  },
+  {
+    "request": 8,
+    "begin": "2026-12-23T02:20:59.867Z",
+    "received": "2026-12-23T02:21:04.278Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 7996,
+    "output": 190,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 8186,
+    "stop": "tool_use"
+  },
+  {
+    "request": 9,
+    "begin": "2026-12-23T02:21:04.285Z",
+    "received": "2026-12-23T02:21:14.460Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 7669,
+    "output": 1057,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 8726,
+    "stop": "tool_use"
+  },
+  {
+    "request": 10,
+    "begin": "2026-12-23T02:21:14.466Z",
+    "received": "2026-12-23T02:21:24.266Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 8755,
+    "output": 1044,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 9799,
+    "stop": "tool_use"
+  },
+  {
+    "request": 11,
+    "begin": "2026-12-23T02:21:24.271Z",
+    "received": "2026-12-23T02:21:28.383Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 8965,
+    "output": 272,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 9237,
+    "stop": "tool_use"
+  },
+  {
+    "request": 12,
+    "begin": "2026-12-23T02:21:28.388Z",
+    "received": "2026-12-23T02:21:34.515Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 9717,
+    "output": 655,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 10372,
+    "stop": "tool_use"
+  },
+  {
+    "request": 13,
+    "begin": "2026-12-23T02:21:34.526Z",
+    "received": "2026-12-23T02:21:49.012Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 10384,
+    "output": 1321,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 11705,
+    "stop": "tool_use"
+  },
+  {
+    "request": 14,
+    "begin": "2026-12-23T02:21:49.020Z",
+    "received": "2026-12-23T02:21:56.205Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 10009,
+    "output": 590,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 10599,
+    "stop": "tool_use"
+  },
+  {
+    "request": 15,
+    "begin": "2026-12-23T02:21:56.215Z",
+    "received": "2026-12-23T02:22:03.915Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 10717,
+    "output": 645,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 11362,
+    "stop": "tool_use"
+  },
+  {
+    "request": 16,
+    "begin": "2026-12-23T02:22:03.925Z",
+    "received": "2026-12-23T02:22:10.771Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 9303,
+    "output": 488,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 9791,
+    "stop": "tool_use"
+  },
+  {
+    "request": 17,
+    "begin": "2026-12-23T02:22:10.785Z",
+    "received": "2026-12-23T02:22:13.583Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 8832,
+    "output": 68,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 8900,
+    "stop": "tool_use"
+  },
+  {
+    "request": 18,
+    "begin": "2026-12-23T02:22:13.593Z",
+    "received": "2026-12-23T02:22:17.532Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 8708,
+    "output": 90,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 8798,
+    "stop": "tool_use"
+  },
+  {
+    "request": 19,
+    "begin": "2026-12-23T02:22:17.536Z",
+    "received": "2026-12-23T02:22:20.058Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 9871,
+    "output": 68,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 9939,
+    "stop": "tool_use"
+  },
+  {
+    "request": 20,
+    "begin": "2026-12-23T02:22:20.064Z",
+    "received": "2026-12-23T02:22:22.505Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 8887,
+    "output": 68,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 8955,
+    "stop": "tool_use"
+  },
+  {
+    "request": 21,
+    "begin": "2026-12-23T02:22:22.530Z",
+    "received": "2026-12-23T02:22:28.605Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 9110,
+    "output": 569,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 9679,
+    "stop": "tool_use"
+  },
+  {
+    "request": 22,
+    "begin": "2026-12-23T02:22:28.611Z",
+    "received": "2026-12-23T02:22:37.594Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 9401,
+    "output": 890,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 10291,
+    "stop": "tool_use"
+  },
+  {
+    "request": 23,
+    "begin": "2026-12-23T02:22:37.606Z",
+    "received": "2026-12-23T02:22:44.025Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 9692,
+    "output": 502,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 10194,
+    "stop": "tool_use"
+  },
+  {
+    "request": 24,
+    "begin": "2026-12-23T02:22:44.029Z",
+    "received": "2026-12-23T02:22:53.837Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 8661,
+    "output": 969,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 9630,
+    "stop": "tool_use"
+  },
+  {
+    "request": 25,
+    "begin": "2026-12-23T02:22:53.845Z",
+    "received": "2026-12-23T02:23:02.980Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 9246,
+    "output": 944,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 10190,
+    "stop": "tool_use"
+  },
+  {
+    "request": 26,
+    "begin": "2026-12-23T02:23:02.992Z",
+    "received": "2026-12-23T02:23:06.588Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 9702,
+    "output": 138,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 9840,
+    "stop": "tool_use"
+  },
+  {
+    "request": 27,
+    "begin": "2026-12-23T02:23:06.597Z",
+    "received": "2026-12-23T02:23:12.341Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 10708,
+    "output": 429,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 11137,
+    "stop": "tool_use"
+  },
+  {
+    "request": 28,
+    "begin": "2026-12-23T02:23:12.349Z",
+    "received": "2026-12-23T02:23:17.840Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 9565,
+    "output": 356,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 9921,
+    "stop": "tool_use"
+  },
+  {
+    "request": 29,
+    "begin": "2026-12-23T02:23:17.854Z",
+    "received": "2026-12-23T02:23:34.878Z",
+    "model": "claude-opus-5-6",
+    "maxOutputTokens": 32768,
+    "input": 9730,
+    "output": 1738,
+    "cached": 0,
+    "created": 0,
+    "cacheDetails": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "total": 11468,
+    "stop": "end_turn"
+  }
+]

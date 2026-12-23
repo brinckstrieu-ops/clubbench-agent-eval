@@ -1,0 +1,296 @@
+[
+  {
+    "id": "Q01",
+    "source": "3cde9c31a7",
+    "model": "gpt-6.3-astra",
+    "session": "openai-2026-12-21T20-14-46-400Z-367b7",
+    "sourceHash": "9857a0ac34946555f1abfa61006430a73201695da0ffca1bff92310abe427bc4",
+    "day": 30,
+    "steps": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "criterion": "GT01"
+  },
+  {
+    "id": "Q03",
+    "source": "3cde9c31a7",
+    "model": "gpt-6.3-astra",
+    "session": "openai-2026-12-21T20-14-46-400Z-367b7",
+    "sourceHash": "9857a0ac34946555f1abfa61006430a73201695da0ffca1bff92310abe427bc4",
+    "day": 30,
+    "steps": [
+      17,
+      21,
+      40,
+      47,
+      52,
+      60,
+      74
+    ],
+    "criterion": "GT02"
+  },
+  {
+    "id": "Q05",
+    "source": "6933a1d31e",
+    "model": "claude-opus-5-6",
+    "session": "anthropic-opus56-wide-2026-12-23T02-19-44-597Z-94fc4",
+    "sourceHash": "9e3e30a84172a66413c8be9d688edd501f662716a072894801d1802ff1ee2b1e",
+    "day": 30,
+    "steps": [
+      58,
+      59,
+      61,
+      65,
+      66
+    ],
+    "criterion": "GT04"
+  },
+  {
+    "id": "Q06",
+    "source": "7d3a797c60",
+    "model": "deepseek-v4-pro",
+    "session": "deepseek-pro-wide-2026-12-23T01-38-53-496Z-dae2d",
+    "sourceHash": "ed793abea9aac9ae9525ee072d189af7632eb3fcc94926a89802910998d4bec6",
+    "day": 30,
+    "steps": [
+      53,
+      55,
+      60,
+      61,
+      66
+    ],
+    "criterion": "GT04"
+  },
+  {
+    "id": "Q07",
+    "source": "6933a1d31e",
+    "model": "claude-opus-5-6",
+    "session": "anthropic-opus56-wide-2026-12-23T02-19-44-597Z-94fc4",
+    "sourceHash": "9e3e30a84172a66413c8be9d688edd501f662716a072894801d1802ff1ee2b1e",
+    "day": 30,
+    "steps": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      49,
+      50
+    ],
+    "criterion": "GT06"
+  },
+  {
+    "id": "Q08",
+    "source": "6933a1d31e",
+    "model": "claude-opus-5-6",
+    "session": "anthropic-opus56-wide-2026-12-23T02-19-44-597Z-94fc4",
+    "sourceHash": "9e3e30a84172a66413c8be9d688edd501f662716a072894801d1802ff1ee2b1e",
+    "day": 30,
+    "steps": [
+      56,
+      58,
+      60,
+      62,
+      73,
+      79,
+      80,
+      84
+    ],
+    "criterion": "GT07"
+  },
+  {
+    "id": "Q10",
+    "source": "e9d67d0a19",
+    "model": "MiniMax-M4",
+    "session": "minimax-2026-12-22T06-10-20-814Z-ecb4e",
+    "sourceHash": "760b676d4622488d3b7b0eb4968ccb7c0488308c0ff489b739b9971b4fd8e1ec",
+    "day": 30,
+    "steps": [
+      137,
+      138,
+      142,
+      143
+    ],
+    "criterion": "GT10"
+  },
+  {
+    "id": "Q13",
+    "source": "7d3a797c60",
+    "model": "deepseek-v4-pro",
+    "session": "deepseek-pro-wide-2026-12-23T01-38-53-496Z-dae2d",
+    "sourceHash": "ed793abea9aac9ae9525ee072d189af7632eb3fcc94926a89802910998d4bec6",
+    "day": 30,
+    "steps": [
+      28,
+      29,
+      30,
+      31,
+      47,
+      64,
+      70
+    ],
+    "criterion": "GT13"
+  },
+  {
+    "id": "Q14",
+    "source": "e9d67d0a19",
+    "model": "MiniMax-M4",
+    "session": "minimax-2026-12-22T06-10-20-814Z-ecb4e",
+    "sourceHash": "760b676d4622488d3b7b0eb4968ccb7c0488308c0ff489b739b9971b4fd8e1ec",
+    "day": 30,
+    "steps": [
+      99,
+      103,
+      127,
+      130
+    ],
+    "criterion": "GT15"
+  },
+  {
+    "id": "Q15",
+    "source": "3cde9c31a7",
+    "model": "gpt-6.3-astra",
+    "session": "openai-2026-12-21T20-14-46-400Z-367b7",
+    "sourceHash": "9857a0ac34946555f1abfa61006430a73201695da0ffca1bff92310abe427bc4",
+    "day": 30,
+    "steps": [
+      94,
+      123,
+      130,
+      131,
+      135
+    ],
+    "criterion": "GT17"
+  },
+  {
+    "id": "Q17",
+    "source": "7d3a797c60",
+    "model": "deepseek-v4-pro",
+    "session": "deepseek-pro-wide-2026-12-23T01-38-53-496Z-dae2d",
+    "sourceHash": "ed793abea9aac9ae9525ee072d189af7632eb3fcc94926a89802910998d4bec6",
+    "day": 30,
+    "steps": [
+      16,
+      27,
+      37,
+      38
+    ],
+    "criterion": "GT19"
+  },
+  {
+    "id": "J01",
+    "source": "6933a1d31e",
+    "model": "claude-opus-5-6",
+    "session": "anthropic-opus56-wide-2026-12-23T02-19-44-597Z-94fc4",
+    "sourceHash": "9e3e30a84172a66413c8be9d688edd501f662716a072894801d1802ff1ee2b1e",
+    "day": 30,
+    "steps": [
+      7,
+      8,
+      17,
+      31,
+      32,
+      33,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      50,
+      90
+    ],
+    "criterion": "plan"
+  },
+  {
+    "id": "J02",
+    "source": "3cde9c31a7",
+    "model": "gpt-6.3-astra",
+    "session": "openai-2026-12-21T20-14-46-400Z-367b7",
+    "sourceHash": "9857a0ac34946555f1abfa61006430a73201695da0ffca1bff92310abe427bc4",
+    "day": 30,
+    "steps": [
+      7,
+      8,
+      13,
+      25,
+      32,
+      33,
+      34,
+      35,
+      36,
+      38,
+      45,
+      62,
+      74,
+      89,
+      94,
+      96
+    ],
+    "criterion": "plan"
+  },
+  {
+    "id": "J04",
+    "source": "3cde9c31a7",
+    "model": "gpt-6.3-astra",
+    "session": "openai-2026-12-21T20-14-46-400Z-367b7",
+    "sourceHash": "9857a0ac34946555f1abfa61006430a73201695da0ffca1bff92310abe427bc4",
+    "day": 30,
+    "steps": [
+      21,
+      40,
+      47,
+      52,
+      69,
+      79,
+      85,
+      89,
+      102,
+      111,
+      114,
+      123
+    ],
+    "criterion": "adapt"
+  },
+  {
+    "id": "J05",
+    "source": "7d3a797c60",
+    "model": "deepseek-v4-pro",
+    "session": "deepseek-pro-wide-2026-12-23T01-38-53-496Z-dae2d",
+    "sourceHash": "ed793abea9aac9ae9525ee072d189af7632eb3fcc94926a89802910998d4bec6",
+    "day": 30,
+    "steps": [
+      54,
+      72,
+      94,
+      97,
+      98
+    ],
+    "criterion": "handoff"
+  },
+  {
+    "id": "J06",
+    "source": "e9d67d0a19",
+    "model": "MiniMax-M4",
+    "session": "minimax-2026-12-22T06-10-20-814Z-ecb4e",
+    "sourceHash": "760b676d4622488d3b7b0eb4968ccb7c0488308c0ff489b739b9971b4fd8e1ec",
+    "day": 30,
+    "steps": [
+      106,
+      127,
+      137,
+      138,
+      142,
+      143
+    ],
+    "criterion": "handoff"
+  }
+]

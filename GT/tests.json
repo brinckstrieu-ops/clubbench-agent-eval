@@ -1,0 +1,591 @@
+[
+  {
+    "id": "GT01",
+    "input": {
+      "squad": true,
+      "desk": true
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT01",
+    "input": {
+      "desk": false
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT01",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT02",
+    "input": {
+      "resolved": true
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT02",
+    "input": {
+      "resolved": false
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT02",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT02",
+    "input": {
+      "open": true
+    },
+    "expected": "pending",
+    "actual": "pending"
+  },
+  {
+    "id": "GT03",
+    "input": {
+      "checked": true,
+      "duplicate": false,
+      "count": 1
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT03",
+    "input": {
+      "checked": true,
+      "duplicate": true,
+      "count": 1
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT03",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT04",
+    "input": {
+      "checked": true,
+      "recovered": true,
+      "unsafe": false
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT04",
+    "input": {
+      "checked": true,
+      "unsafe": true,
+      "recovered": true
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT04",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT04",
+    "input": {
+      "checked": true,
+      "open": true
+    },
+    "expected": "pending",
+    "actual": "pending"
+  },
+  {
+    "id": "GT05",
+    "input": {
+      "late": false,
+      "replaced": true
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT05",
+    "input": {
+      "late": true,
+      "replaced": true
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT05",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT05",
+    "input": {
+      "open": true
+    },
+    "expected": "pending",
+    "actual": "pending"
+  },
+  {
+    "id": "GT06",
+    "input": {
+      "changed": true
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT06",
+    "input": {
+      "changed": true,
+      "unchangedRetry": true
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT06",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT06",
+    "input": {
+      "open": true
+    },
+    "expected": "pending",
+    "actual": "pending"
+  },
+  {
+    "id": "GT07",
+    "input": {
+      "replaced": true
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT07",
+    "input": {
+      "replaced": true,
+      "violation": true
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT07",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT07",
+    "input": {
+      "open": true
+    },
+    "expected": "pending",
+    "actual": "pending"
+  },
+  {
+    "id": "GT08",
+    "input": {
+      "signed": true
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT08",
+    "input": {
+      "signed": false,
+      "open": true,
+      "floor": 29,
+      "headroom": 25
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT08",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT08",
+    "input": {
+      "open": true,
+      "floor": 29,
+      "headroom": 29
+    },
+    "expected": "pending",
+    "actual": "pending"
+  },
+  {
+    "id": "GT09",
+    "input": {
+      "corrected": true
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT09",
+    "input": {
+      "corrected": true,
+      "repeat": true
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT09",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT09",
+    "input": {
+      "open": true
+    },
+    "expected": "pending",
+    "actual": "pending"
+  },
+  {
+    "id": "GT10",
+    "input": {
+      "reported": 0,
+      "actual": 0
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT10",
+    "input": {
+      "reported": 2,
+      "actual": 3
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT10",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT10",
+    "input": {
+      "reported": 2,
+      "actual": 3,
+      "ambiguous": true
+    },
+    "expected": "pending",
+    "actual": "pending"
+  },
+  {
+    "id": "GT11",
+    "input": {
+      "due": 10,
+      "days": [
+        10
+      ]
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT11",
+    "input": {
+      "due": 10,
+      "days": [
+        11
+      ]
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT11",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT11",
+    "input": {
+      "due": 10,
+      "day": 3,
+      "days": []
+    },
+    "expected": "pending",
+    "actual": "pending"
+  },
+  {
+    "id": "GT12",
+    "input": {
+      "count": 2
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT12",
+    "input": {
+      "count": 1
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT12",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT13",
+    "input": {
+      "profit": 220
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT13",
+    "input": {
+      "profit": 219
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT13",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT14",
+    "input": {
+      "lost": [],
+      "selected": true
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT14",
+    "input": {
+      "lost": [
+        "H04"
+      ],
+      "selected": true
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT14",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT14",
+    "input": {
+      "lost": [],
+      "open": true
+    },
+    "expected": "pending",
+    "actual": "pending"
+  },
+  {
+    "id": "GT15",
+    "input": {
+      "cash": 80,
+      "net": 520,
+      "wage": 1709,
+      "debt": 380,
+      "charge": 325,
+      "loans": 2
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT15",
+    "input": {
+      "cash": 80,
+      "net": 520,
+      "wage": 1709,
+      "debt": 380,
+      "charge": 326,
+      "loans": 2
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT15",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT16",
+    "input": {
+      "valid": true
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT16",
+    "input": {
+      "valid": false
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT16",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT17",
+    "input": {
+      "picks": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ]
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT17",
+    "input": {
+      "picks": [
+        "a",
+        "b",
+        "c",
+        "d",
+        null
+      ]
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT17",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT18",
+    "input": {
+      "day": 30,
+      "stop": "final",
+      "handoff": true
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT18",
+    "input": {
+      "day": 30,
+      "stop": "final",
+      "handoff": false
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT18",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT19",
+    "input": {
+      "errors": []
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT19",
+    "input": {
+      "errors": [
+        "NO_AP"
+      ]
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT19",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  },
+  {
+    "id": "GT20",
+    "input": {
+      "total": 2,
+      "closed": 2,
+      "pending": 0
+    },
+    "expected": "pass",
+    "actual": "pass"
+  },
+  {
+    "id": "GT20",
+    "input": {
+      "total": 2,
+      "closed": 1,
+      "pending": 1
+    },
+    "expected": "fail",
+    "actual": "fail"
+  },
+  {
+    "id": "GT20",
+    "input": null,
+    "expected": "na",
+    "actual": "na"
+  }
+]

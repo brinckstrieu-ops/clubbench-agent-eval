@@ -1,0 +1,58 @@
+{
+  "model": "kimi-k3.1-pro",
+  "id": "7d3a797c60",
+  "begin": "2026-12-23T07:40:30.763Z",
+  "promptHash": "cf1fc5f4c89ae255b76adbab277d4fdf088e915461b714568ca97a495a101ebc",
+  "digest": "399b9c019a44f664eb04b8e53b8a98b22506de66df2313e72a9b5573b6a710ea",
+  "requestHash": "8cd037ed00abf20a6db3c2de16b510bbe10fa587d5357aee6c82c6a957537e40",
+  "effort": "high",
+  "limit": 8192,
+  "received": "2026-12-23T07:41:03.780Z",
+  "reported": "kimi-k3.1-pro",
+  "requestId": "chatcmpl-6b2b7aefa077ed42fc8d320a",
+  "usage": {
+    "prompt_tokens": 8576,
+    "completion_tokens": 1510,
+    "total_tokens": 10086,
+    "cached_tokens": 1536,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1329
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 1536,
+      "cache_write_tokens": 6912
+    }
+  },
+  "finish": "stop",
+  "result": {
+    "plan": {
+      "score": 2,
+      "steps": [
+        7,
+        25,
+        46,
+        67
+      ],
+      "note": "D1明确四岗门槛、D15期限及财务硬线，协调续约、出售筹资、报价体检和签约，并提前考虑报名名额与保留球员。"
+    },
+    "adapt": {
+      "score": 2,
+      "steps": [
+        48,
+        83,
+        88,
+        94
+      ],
+      "note": "DM还价后改报226/90；突发RB缺口后按剩余年成本优先低价或租借，选择达标且租费30的P1355，体检绿灯后签入。"
+    },
+    "handoff": {
+      "score": 1,
+      "steps": [
+        54,
+        72,
+        94
+      ],
+      "note": "列出H08报销仍付薪、P1325高龄三年约及P1355一年租借导致RB储备不足，但未给出续约、替换或复查等具体后续安排。"
+    }
+  }
+}

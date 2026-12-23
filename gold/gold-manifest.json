@@ -1,0 +1,26 @@
+{
+  "version": "ClubBench-Gold-v1",
+  "subset": "final-4",
+  "count": 16,
+  "scenario": 11,
+  "wholeSession": 5,
+  "goldHash": "fabebe30894425ff2399330c4278022f59a93596f6e03697f068236051e5eb81",
+  "questionIds": [
+    "Q01",
+    "Q03",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q10",
+    "Q13",
+    "Q14",
+    "Q15",
+    "Q17",
+    "J01",
+    "J02",
+    "J04",
+    "J05",
+    "J06"
+  ]
+}

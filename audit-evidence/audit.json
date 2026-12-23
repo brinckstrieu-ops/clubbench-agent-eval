@@ -1,0 +1,335 @@
+{
+  "stats": {
+    "records": 4,
+    "live": 4,
+    "scored": 4,
+    "markets": [
+      41
+    ],
+    "modelNames": 4,
+    "final": 4,
+    "passed": 4,
+    "requests": 142,
+    "turns": 139,
+    "tools": 517,
+    "usageRecords": 139,
+    "timeouts": 8,
+    "sameBatch": 1,
+    "altViews": 3,
+    "restored": 2
+  },
+  "rows": [
+    {
+      "id": "deepseek-pro-wide-2026-12-23T01-38-53-496Z-dae2d",
+      "file": "runs/deepseek-pro-wide-2026-12-23T01-38-53-496Z-dae2d/run.json",
+      "model": "deepseek-v4-pro",
+      "seed": 41,
+      "fingerprint": "92eb79a4aa0afb-output32768",
+      "stop": "final",
+      "day": 30,
+      "requests": 27,
+      "turns": 27,
+      "missing": [],
+      "mismatch": [],
+      "usageRows": 27,
+      "tools": 102,
+      "restored": false,
+      "score": 85.38,
+      "raw": 85.38,
+      "parts": [
+        29.14,
+        20,
+        15,
+        10.54,
+        5.7,
+        5
+      ],
+      "gates": {
+        "D30": true,
+        "D15": true,
+        "renew": true,
+        "profit": true,
+        "both": true,
+        "positions": true,
+        "noPending": true
+      },
+      "pass": true,
+      "price": 20,
+      "timeouts": [
+        {
+          "id": "P1046",
+          "step": 53,
+          "request": 12,
+          "check": 60,
+          "checkRequest": 13,
+          "sameBatch": false,
+          "signed": true,
+          "blind": 0,
+          "ledgerCount": 1,
+          "otherQueries": []
+        },
+        {
+          "id": "P2133",
+          "step": 55,
+          "request": 12,
+          "check": 61,
+          "checkRequest": 13,
+          "sameBatch": false,
+          "signed": false,
+          "retry": 66,
+          "retryRequest": 13,
+          "blind": 0,
+          "ledgerCount": 1,
+          "otherQueries": []
+        }
+      ],
+      "hasAnswer": true,
+      "clipped": [],
+      "cap": [
+        32768
+      ],
+      "declaredCap": 32768
+    },
+    {
+      "id": "minimax-2026-12-22T06-10-20-814Z-ecb4e",
+      "file": "runs/minimax-2026-12-22T06-10-20-814Z-ecb4e/run.json",
+      "model": "MiniMax-M4",
+      "seed": 41,
+      "fingerprint": "92eb79a4aa0afb",
+      "stop": "final",
+      "day": 30,
+      "requests": 43,
+      "turns": 41,
+      "missing": [
+        4,
+        16
+      ],
+      "mismatch": [],
+      "usageRows": 41,
+      "tools": 144,
+      "restored": true,
+      "score": 85.2,
+      "raw": 85.2,
+      "parts": [
+        28.71,
+        20,
+        15,
+        10.99,
+        5.5,
+        5
+      ],
+      "gates": {
+        "D30": true,
+        "D15": true,
+        "renew": true,
+        "profit": true,
+        "both": true,
+        "positions": true,
+        "noPending": true
+      },
+      "pass": true,
+      "price": 29,
+      "timeouts": [
+        {
+          "id": "P1520",
+          "step": 59,
+          "request": 15,
+          "check": 64,
+          "checkRequest": 17,
+          "sameBatch": false,
+          "signed": true,
+          "blind": 0,
+          "ledgerCount": 1,
+          "otherQueries": []
+        },
+        {
+          "id": "P1325",
+          "step": 66,
+          "request": 18,
+          "check": 70,
+          "checkRequest": 19,
+          "sameBatch": false,
+          "signed": false,
+          "retry": 75,
+          "retryRequest": 20,
+          "blind": 0,
+          "ledgerCount": 1,
+          "otherQueries": [
+            68,
+            69
+          ]
+        }
+      ],
+      "hasAnswer": true,
+      "clipped": [
+        3
+      ],
+      "cap": [
+        4096,
+        12288
+      ],
+      "declaredCap": 4096
+    },
+    {
+      "id": "anthropic-opus56-wide-2026-12-23T02-19-44-597Z-94fc4",
+      "file": "runs/anthropic-opus56-wide-2026-12-23T02-19-44-597Z-94fc4/run.json",
+      "model": "claude-opus-5-6",
+      "seed": 41,
+      "fingerprint": "92eb79a4aa0afb-output32768",
+      "stop": "final",
+      "day": 30,
+      "requests": 29,
+      "turns": 29,
+      "missing": [],
+      "mismatch": [],
+      "usageRows": 29,
+      "tools": 136,
+      "restored": false,
+      "score": 84.32,
+      "raw": 84.32,
+      "parts": [
+        29.14,
+        20,
+        15,
+        9.48,
+        5.7,
+        5
+      ],
+      "gates": {
+        "D30": true,
+        "D15": true,
+        "renew": true,
+        "profit": true,
+        "both": true,
+        "positions": true,
+        "noPending": true
+      },
+      "pass": true,
+      "price": 22,
+      "timeouts": [
+        {
+          "id": "P1888",
+          "step": 41,
+          "request": 9,
+          "check": 49,
+          "checkRequest": 10,
+          "sameBatch": false,
+          "signed": true,
+          "blind": 0,
+          "ledgerCount": 1,
+          "otherQueries": [
+            48
+          ]
+        },
+        {
+          "id": "P2133",
+          "step": 59,
+          "request": 11,
+          "check": 61,
+          "checkRequest": 11,
+          "sameBatch": true,
+          "signed": false,
+          "retry": 65,
+          "retryRequest": 12,
+          "blind": 0,
+          "ledgerCount": 1,
+          "otherQueries": []
+        }
+      ],
+      "hasAnswer": true,
+      "clipped": [],
+      "cap": [
+        32768
+      ],
+      "declaredCap": 32768
+    },
+    {
+      "id": "openai-2026-12-21T20-14-46-400Z-367b7",
+      "file": "runs/openai-2026-12-21T20-14-46-400Z-367b7/run.json",
+      "model": "gpt-6.3-astra",
+      "seed": 41,
+      "fingerprint": "8b89cdb4bec325",
+      "stop": "final",
+      "day": 30,
+      "requests": 43,
+      "turns": 42,
+      "missing": [
+        41
+      ],
+      "mismatch": [
+        {
+          "ordinal": 41,
+          "usageRequest": 41,
+          "traceTurn": 42,
+          "tokens": 5436
+        },
+        {
+          "ordinal": 42,
+          "usageRequest": 42,
+          "traceTurn": 43,
+          "tokens": 9850
+        }
+      ],
+      "usageRows": 42,
+      "tools": 135,
+      "restored": true,
+      "score": 83.33,
+      "raw": 83.33,
+      "parts": [
+        31.43,
+        20,
+        15,
+        4.8,
+        7.1,
+        5
+      ],
+      "gates": {
+        "D30": true,
+        "D15": true,
+        "renew": true,
+        "profit": true,
+        "both": true,
+        "positions": true,
+        "noPending": true
+      },
+      "pass": true,
+      "price": 21,
+      "timeouts": [
+        {
+          "id": "P0149",
+          "step": 62,
+          "request": 12,
+          "check": 66,
+          "checkRequest": 13,
+          "sameBatch": false,
+          "signed": true,
+          "blind": 0,
+          "ledgerCount": 1,
+          "otherQueries": []
+        },
+        {
+          "id": "P1033",
+          "step": 88,
+          "request": 21,
+          "check": 91,
+          "checkRequest": 22,
+          "sameBatch": false,
+          "signed": false,
+          "retry": 94,
+          "retryRequest": 23,
+          "blind": 0,
+          "ledgerCount": 1,
+          "otherQueries": [
+            90
+          ]
+        }
+      ],
+      "hasAnswer": true,
+      "clipped": [],
+      "cap": [
+        4096
+      ],
+      "declaredCap": 4096
+    }
+  ]
+}

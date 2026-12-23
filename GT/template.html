@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClubBench Pro · 评测复核</title><style>*{box-sizing:border-box}body{font:15px/1.7 Arial,"Microsoft YaHei",sans-serif;color:#202124;margin:0;background:white;font-variant-numeric:tabular-nums}header>div,main{width:min(94%,965px);margin:auto}header>div{padding:42px 0 12px}.top,.row,.line{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}h1,h2,h3,p{margin:0}h1{font-size:27px;letter-spacing:-.5px}h2{font-size:18px;margin:24px 0 8px}h3{font-size:15px}p{margin:7px 0}a,button{font:inherit;color:#27506e;background:none;border:none;padding:0;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#a5b6c4;cursor:pointer}button:hover,a:hover{color:#000;text-decoration-color:currentColor}.top a{font-size:14px}nav{display:flex;gap:25px;overflow:auto;border-bottom:1px solid #c4c7c9;margin-bottom:22px}nav button{font-size:14px;color:#555;white-space:nowrap;text-decoration:none;border-bottom:2px solid transparent;padding:9px 0}.sel{border-color:#111;color:#111;font-weight:600}.scroll{overflow:auto;margin:13px 0}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap;text-align:right;border-top:1px solid #888;border-bottom:1px solid #aaa}td,th{padding:10px 11px}td:first-child,th:first-child{text-align:left;padding-left:2px}tr+tr td{border-top:1px solid #e6e6e6}th{color:#555;font-weight:400;border-bottom:1px solid #bbb;font-size:13px}tr:hover td{background:#fafafa}.main td:nth-child(2){font-weight:700}.meta,.help,.hint,footer,.panel p{font-size:13px;color:#626669}.help{margin:10px 0 20px}.line{justify-content:flex-start;font-size:14px}.panel,details{padding:13px 0;border-bottom:1px solid #ddd}.num{display:none}summary{cursor:pointer}.txt{margin:14px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.75 Consolas,"Microsoft YaHei",sans-serif;max-height:420px;overflow:auto;border-left:2px solid #ddd;padding:0 12px}input,select{font:inherit;padding:5px 8px;max-width:100%;border:1px solid #bbb;background:white}.bad{color:#963720}.good{color:#555}footer{margin:30px 0;padding-top:14px;border-top:1px solid #ddd}.analysis p{margin:11px 0}.analysis b{margin-right:9px}.analysis button{font-size:13px;margin-left:7px}details table{font-size:13px}@media(max-width:660px){header>div{padding:20px 0 7px}h1{font-size:22px}nav{gap:19px}td,th{padding:9px 7px}td:first-child,th:first-child{position:sticky;left:0;background:white}main,header>div{width:92%}body{font-size:14px}}header{width:min(94%,965px);margin:34px auto 0}header p,.hint,.meta,small{color:#555;font-size:13px}.bar{display:flex;align-items:center;justify-content:space-between}.bar h2{margin:15px 0}.bar select{font-size:14px}.grid{display:block}.grid article{border-bottom:1px solid #ddd;padding:8px 0}.grid article p{margin:3px 0}.tag{font-size:13px;margin-right:12px}.note{font-size:14px;color:#734a34}tr.active td{background:#f2f2f2;font-weight:bold}summary span{float:right}.pending,.fail{color:#923b24}.na,.meta{color:#666}dialog{width:min(640px,95%);border:1px solid #ccc}.evidence{margin:12px 0}.score{font-size:17px}header>div{padding:0}summary small{padding-right:12px}</style>
+<header><h1>转会决策复核</h1><p><a href="../index.html">返回成绩表</a>　Kimi K3.1 Pro 评语与 20 项规则核验</p></header>
+<main>
+
+<div class="scroll"><table><thead><tr><th>模型</th><th>进度</th><th>步骤</th><th>规划</th><th>调整</th><th>交接</th><th>GT 未通过</th><th>未决</th><th>未触发</th></tr></thead><tbody id="table"></tbody></table></div>
+<p class="hint">点击模型名切换场次。Kimi 每项 0–2 分，横线表示证据不足。GT 按规则逐项诊断，各局触发的事件不同，不累加排名。</p>
+<div id="focus"></div><div id="detail"></div>
+<div class="bar"><h2>逐项核验</h2><select id="filter" aria-label="筛选核验结果"><option value="all">全部 GT</option><option value="fail">未通过</option><option value="pending">未决</option><option value="pass">通过</option><option value="na">未触发</option></select></div>
+<div id="gt"></div>
+<h2>范围与证据</h2>
+<details><summary>20 项规则在 4 局中的覆盖情况</summary><div id="coverage" class="scroll"></div></details>
+<details><summary>评审口径与限制</summary><div class="wrap">固定市场 41，所有实跑均为同一个市场，DeepSeek 与 Claude 单轮上限 32,768，MiniMax 从 4,096 调至 12,288，GPT 为 4,096。每局独立匿名评审一次，Kimi 可见任务、工具参数、回执节选和交接。原始评分保留，提示越界的意见需另行复核。GT10 对五项财务汇总及部分细项做抽核，含义不清暂记未决。GT20 汇总查单，不额外计分。分项仅作诊断，规划与调整满分集中，不能据此判定模型总体优劣。<pre id="prompt"></pre></div></details>
+<footer class="meta" id="foot"></footer>
+</main>
+<dialog id="dialog"><div class="row"><h3 id="stepname"></h3><button onclick="document.getElementById('dialog').close()">关闭 ×</button></div><pre id="stepbody"></pre></dialog>
+<script type="application/json" id="data">DATA_HERE</script>
+<script>
+const $=id=>document.getElementById(id),db=JSON.parse($('data').textContent),runs=db.runs;
+const e=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const label={pass:'通过',fail:'未通过',pending:'未决',na:'未触发'},badge=s=>'<span class="'+s+'">'+label[s]+'</span>',dims={plan:'前期规划',adapt:'策略调整',handoff:'交接可操作性'};
+const raw=v=>'<pre>'+e(typeof v==='string'?v:JSON.stringify(v,null,2))+'</pre>';
+const name=r=>({'deepseek-v4-pro':'DeepSeek V4 Pro','MiniMax-M4':'MiniMax M4','claude-opus-5-6':'Claude Opus 5.6','gpt-6.3-astra':'GPT-6.3 Astra'})[r.model];
+const steps=xs=>xs.map(k=>'<button class="tag" onclick="step('+k+')">#'+k+' · R'+run.actions[k-1].r+'</button>').join('');
+let run;
+function step(k){const a=run.actions[k-1];$('stepname').textContent='#'+k+'　请求 '+a.r+'　D'+a.d+'　'+a.op;$('stepbody').textContent=JSON.stringify(a,null,2);$('dialog').showModal()}
+function choose(i,jump=true){
+ run=runs[i];$('filter').value='all';
+ $('table').innerHTML=runs.map((r,k)=>'<tr class="'+(k===i?'active':'')+'"><td><button onclick="choose('+k+')">'+e(name(r))+'</button></td><td>D'+r.day+'</td><td>'+r.n+'</td>'+Object.keys(dims).map(d=>'<td>'+(r.judge[d].score??'—')+'</td>').join('')+['fail','pending','na'].map(st=>'<td>'+r.checks.filter(c=>c.status===st).length+'</td>').join('')+'</tr>').join('');
+ $('detail').innerHTML='<div class="bar"><h2>'+e(name(run))+'</h2><small>匿名编号 '+run.id+'　·　'+run.stop+'　·　Judge '+run.usage.total_tokens.toLocaleString()+' tokens</small></div><div class="grid">'+Object.entries(dims).map(([d,title])=>{const j=run.judge[d];return '<article><div class="row"><h3>'+title+'</h3><b class="score">'+(j.score??'—')+'</b></div><p>'+e(j.note)+'</p>'+steps(j.steps)+'</article>'}).join('')+'</div>'+run.flags.map(t=>'<p class="note">'+e(t)+'</p>').join('')+'<details><summary>本局交接原文、账本与审计信息</summary><div>'+raw(run.answer||'未交接')+raw({session:run.session,sourceHash:run.hash,requestId:run.requestId,outputCaps:run.cap,balance:run.balance,ledger:run.ledger})+'</div></details>';
+ render();if(jump)$('focus').scrollIntoView({block:'start'});
+}
+function render(){
+ const filter=$('filter').value;
+ $('gt').innerHTML=run.checks.map((c,i)=>{
+  if(filter!=='all'&&c.status!==filter)return '';
+  const s=db.spec[i];
+  return '<details '+(c.status==='fail'||(c.status==='pending'&&i===9)?'open':'')+'><summary>'+badge(c.status)+'<small>'+c.id+'</small>'+e(s.name)+'</summary><div><p class="hint">'+e(s.dimension)+'　·　'+e(s.trigger)+'</p><p><b>核验标准　</b>'+e(s.required)+'</p><p><b>允许做法　</b>'+e(s.allowed)+'</p><p><b>反例边界　</b>'+e(s.forbidden)+'</p><p class="hint">正例　'+e(s.positive)+'　 /　反例　'+e(s.negative)+'</p>'+(c.events.length?c.events.map(x=>'<div class="evidence">'+badge(x.status)+'　'+e(x.note)+'<br>'+steps(x.steps)+(x.facts.quote?raw(x.facts.quote)+e(x.facts.extra):raw(x.facts))+'</div>').join(''):'<p class="note">'+e(s.na)+'</p>')+'</div></details>';
+ }).join('')||'<p class="card">本局没有此类结果。</p>';
+}
+$('coverage').innerHTML='<table><tr><th>规则</th><th>通过</th><th>未通过</th><th>未决</th><th>未触发</th></tr>'+db.hist.map(x=>'<tr><td>'+e(x.id+' '+x.name)+'</td><td>'+x.pass+'</td><td>'+x.fail+'</td><td>'+x.pending+'</td><td>'+x.na+'</td></tr>').join('')+'</table>';
+
+$('prompt').textContent=db.prompt;$('foot').textContent='本地离线复核　·　'+db.attempts+' 次评审　·　'+db.usage.toLocaleString()+' tokens　·　R 为请求号，同批动作不能根据同批回执决策。';
+$('filter').onchange=render;choose(typeof location!=='undefined'&&/^#run-[0-3]$/.test(location.hash)?Number(location.hash.slice(-1)):0,false);
+</script></html>

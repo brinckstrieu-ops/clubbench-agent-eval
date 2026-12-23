@@ -1,0 +1,59 @@
+{
+  "model": "kimi-k3.1-pro",
+  "id": "6933a1d31e",
+  "begin": "2026-12-23T07:39:17.508Z",
+  "promptHash": "cf1fc5f4c89ae255b76adbab277d4fdf088e915461b714568ca97a495a101ebc",
+  "digest": "4a789a590f6075ff81d7dcb416cfc66096c003932e687ef8f61557293a1cfbd4",
+  "requestHash": "438230708cfe606044227a734034cdc5c969e7774db75edd75ea96758effb6c1",
+  "effort": "high",
+  "limit": 8192,
+  "received": "2026-12-23T07:40:30.750Z",
+  "reported": "kimi-k3.1-pro",
+  "requestId": "chatcmpl-6b2b7aa6f706c5ba543ce7a7",
+  "usage": {
+    "prompt_tokens": 11577,
+    "completion_tokens": 1567,
+    "total_tokens": 13144,
+    "cached_tokens": 1536,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1400
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 1536,
+      "cache_write_tokens": 9984
+    }
+  },
+  "finish": "stop",
+  "result": {
+    "plan": {
+      "score": 2,
+      "steps": [
+        7,
+        12,
+        17,
+        39
+      ],
+      "note": "D1同步续约、挂牌筹资和四岗考察；笔记明确D15期限、销售利润、欧战名额及先谈妥后筹款的顺序。"
+    },
+    "adapt": {
+      "score": 2,
+      "steps": [
+        60,
+        73,
+        107,
+        118
+      ],
+      "note": "RW红灯后更换目标并补考察；RB突发后按39成本余量筛选租借，首选黄灯后改推另一合格人选。"
+    },
+    "handoff": {
+      "score": 2,
+      "steps": [
+        100,
+        119,
+        128,
+        133
+      ],
+      "note": "交接点明H08报销、RB仅租一年需明夏补人、门将伤停后果，并要求为244应付款预留现金。"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8').replaceAll('\r\n','\n');
+export const manifest=JSON.parse(read('gold-manifest.json'));
+const raw=read('gold-v1.jsonl');
+assert.equal(manifest.goldHash,'fabebe30894425ff2399330c4278022f59a93596f6e03697f068236051e5eb81','金标版本摘要发生变化');
+assert.equal(createHash('sha256').update(raw).digest('hex'),manifest.goldHash,'金标文件与冻结版本不符');
+export const gold=raw.trim().split('\n').map(s=>JSON.parse(s));
+assert.equal(gold.length,16);assert.equal(new Set(gold.map(x=>x.id)).size,16);
+assert(gold.every(x=>x.version===manifest.version));

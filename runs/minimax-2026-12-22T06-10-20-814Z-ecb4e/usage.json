@@ -1,0 +1,699 @@
+[
+  {
+    "request": 1,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 2895,
+      "total_characters": 0,
+      "prompt_tokens": 2855,
+      "completion_tokens": 40,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "request": 2,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 8144,
+      "total_characters": 0,
+      "prompt_tokens": 4079,
+      "completion_tokens": 4065,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3452
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 3,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 10051,
+      "total_characters": 0,
+      "prompt_tokens": 5955,
+      "completion_tokens": 4096,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4095
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 5,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 15907,
+      "total_characters": 0,
+      "prompt_tokens": 5973,
+      "completion_tokens": 9934,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9063
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 5632
+      }
+    }
+  },
+  {
+    "request": 6,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 7487,
+      "total_characters": 0,
+      "prompt_tokens": 7089,
+      "completion_tokens": 398,
+      "completion_tokens_details": {
+        "reasoning_tokens": 263
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 180
+      }
+    }
+  },
+  {
+    "request": 7,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 10421,
+      "total_characters": 0,
+      "prompt_tokens": 6463,
+      "completion_tokens": 3958,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3674
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2684
+      }
+    }
+  },
+  {
+    "request": 8,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 14306,
+      "total_characters": 0,
+      "prompt_tokens": 7456,
+      "completion_tokens": 6850,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5779
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2864
+      }
+    }
+  },
+  {
+    "request": 9,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 12490,
+      "total_characters": 0,
+      "prompt_tokens": 7116,
+      "completion_tokens": 5374,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4786
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2688
+      }
+    }
+  },
+  {
+    "request": 10,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 7711,
+      "total_characters": 0,
+      "prompt_tokens": 6375,
+      "completion_tokens": 1336,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1201
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2688
+      }
+    }
+  },
+  {
+    "request": 11,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 11661,
+      "total_characters": 0,
+      "prompt_tokens": 7739,
+      "completion_tokens": 3922,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3727
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 12,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 16951,
+      "total_characters": 0,
+      "prompt_tokens": 7403,
+      "completion_tokens": 9548,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8950
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 13,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 9040,
+      "total_characters": 0,
+      "prompt_tokens": 6424,
+      "completion_tokens": 2616,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2529
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 14,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 8275,
+      "total_characters": 0,
+      "prompt_tokens": 6608,
+      "completion_tokens": 1667,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1636
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    }
+  },
+  {
+    "request": 15,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 12593,
+      "total_characters": 0,
+      "prompt_tokens": 7714,
+      "completion_tokens": 4879,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4194
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2816
+      }
+    }
+  },
+  {
+    "request": 17,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 7499,
+      "total_characters": 0,
+      "prompt_tokens": 6796,
+      "completion_tokens": 703,
+      "completion_tokens_details": {
+        "reasoning_tokens": 656
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2684
+      }
+    }
+  },
+  {
+    "request": 18,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 7085,
+      "total_characters": 0,
+      "prompt_tokens": 6131,
+      "completion_tokens": 954,
+      "completion_tokens_details": {
+        "reasoning_tokens": 881
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 19,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 13371,
+      "total_characters": 0,
+      "prompt_tokens": 7306,
+      "completion_tokens": 6065,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5927
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    }
+  },
+  {
+    "request": 20,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 15236,
+      "total_characters": 0,
+      "prompt_tokens": 6405,
+      "completion_tokens": 8831,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8227
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    }
+  },
+  {
+    "request": 21,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 10857,
+      "total_characters": 0,
+      "prompt_tokens": 7077,
+      "completion_tokens": 3780,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3678
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 22,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 11696,
+      "total_characters": 0,
+      "prompt_tokens": 7417,
+      "completion_tokens": 4279,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3451
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 23,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 13554,
+      "total_characters": 0,
+      "prompt_tokens": 8058,
+      "completion_tokens": 5496,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5062
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 24,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 9088,
+      "total_characters": 0,
+      "prompt_tokens": 8185,
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "reasoning_tokens": 872
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 25,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 11632,
+      "total_characters": 0,
+      "prompt_tokens": 7322,
+      "completion_tokens": 4310,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4282
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 26,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 11649,
+      "total_characters": 0,
+      "prompt_tokens": 6260,
+      "completion_tokens": 5389,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5218
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 27,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 8515,
+      "total_characters": 0,
+      "prompt_tokens": 6619,
+      "completion_tokens": 1896,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1521
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    }
+  },
+  {
+    "request": 28,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 8324,
+      "total_characters": 0,
+      "prompt_tokens": 6952,
+      "completion_tokens": 1372,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1347
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2684
+      }
+    }
+  },
+  {
+    "request": 29,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 7813,
+      "total_characters": 0,
+      "prompt_tokens": 5930,
+      "completion_tokens": 1883,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1582
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 30,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 11779,
+      "total_characters": 0,
+      "prompt_tokens": 8366,
+      "completion_tokens": 3413,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2993
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 31,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 8038,
+      "total_characters": 0,
+      "prompt_tokens": 6517,
+      "completion_tokens": 1521,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1483
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 32,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 9391,
+      "total_characters": 0,
+      "prompt_tokens": 7290,
+      "completion_tokens": 2101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1973
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 33,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 9392,
+      "total_characters": 0,
+      "prompt_tokens": 6924,
+      "completion_tokens": 2468,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2135
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 34,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 13236,
+      "total_characters": 0,
+      "prompt_tokens": 7117,
+      "completion_tokens": 6119,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5893
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2684
+      }
+    }
+  },
+  {
+    "request": 35,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 7975,
+      "total_characters": 0,
+      "prompt_tokens": 7082,
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "reasoning_tokens": 844
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2684
+      }
+    }
+  },
+  {
+    "request": 36,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 10536,
+      "total_characters": 0,
+      "prompt_tokens": 7801,
+      "completion_tokens": 2735,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2419
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2688
+      }
+    }
+  },
+  {
+    "request": 37,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 14531,
+      "total_characters": 0,
+      "prompt_tokens": 6711,
+      "completion_tokens": 7820,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7763
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 38,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 10914,
+      "total_characters": 0,
+      "prompt_tokens": 6344,
+      "completion_tokens": 4570,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4237
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 39,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 7371,
+      "total_characters": 0,
+      "prompt_tokens": 6769,
+      "completion_tokens": 602,
+      "completion_tokens_details": {
+        "reasoning_tokens": 529
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2684
+      }
+    }
+  },
+  {
+    "request": 40,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 6649,
+      "total_characters": 0,
+      "prompt_tokens": 6057,
+      "completion_tokens": 592,
+      "completion_tokens_details": {
+        "reasoning_tokens": 564
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 41,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 5842,
+      "total_characters": 0,
+      "prompt_tokens": 5678,
+      "completion_tokens": 164,
+      "completion_tokens_details": {
+        "reasoning_tokens": 136
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      }
+    }
+  },
+  {
+    "request": 42,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 6550,
+      "total_characters": 0,
+      "prompt_tokens": 5758,
+      "completion_tokens": 792,
+      "completion_tokens_details": {
+        "reasoning_tokens": 478
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    }
+  },
+  {
+    "request": 43,
+    "model": "MiniMax-M4",
+    "zone": "cn",
+    "usage": {
+      "total_tokens": 9492,
+      "total_characters": 0,
+      "prompt_tokens": 6158,
+      "completion_tokens": 3334,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2556
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    }
+  }
+]

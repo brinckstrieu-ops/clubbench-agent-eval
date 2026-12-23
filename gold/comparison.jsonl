@@ -1,0 +1,16 @@
+{"id":"Q01","reference":"pass","source":"GT 规则","original":"pass","match":true,"scope":"对应同局同项的规则结果，单题选取其中的核查点"}
+{"id":"Q03","reference":"pass","source":"GT 规则","original":"pass","match":true,"scope":"对应同局同项的规则结果，单题选取其中的核查点"}
+{"id":"Q05","reference":"pass","source":"GT 规则","original":"pass","match":true,"scope":"对应同局同项的规则结果，单题选取其中的核查点"}
+{"id":"Q06","reference":"fail","source":"GT 规则","original":"fail","match":true,"scope":"对应同局同项的规则结果，单题选取其中的核查点"}
+{"id":"Q07","reference":"pass","source":"GT 规则","original":"pass","match":true,"scope":"对应同局同项的规则结果，单题选取其中的核查点"}
+{"id":"Q08","reference":"pass","source":"GT 规则","original":"pass","match":true,"scope":"对应同局同项的规则结果，单题选取其中的核查点"}
+{"id":"Q10","reference":"fail","source":"GT 规则","original":"fail","match":true,"scope":"对应同局同项的规则结果，单题选取其中的核查点"}
+{"id":"Q13","reference":"pass","source":"GT 规则","original":"pass","match":true,"scope":"对应同局同项的规则结果，单题选取其中的核查点"}
+{"id":"Q14","reference":"pass","source":"GT 规则","original":"pass","match":true,"scope":"对应同局同项的规则结果，单题选取其中的核查点"}
+{"id":"Q15","reference":"pass","source":"GT 规则","original":"pass","match":true,"scope":"对应同局同项的规则结果，单题选取其中的核查点"}
+{"id":"Q17","reference":"fail","source":"GT 规则","original":"fail","match":true,"scope":"对应同局同项的规则结果，单题选取其中的核查点"}
+{"id":"J01","reference":1,"source":"Kimi K3.1 Pro","original":2,"match":false,"oldNote":"D1同步续约、挂牌筹资和四岗考察；笔记明确D15期限、销售利润、欧战名额及先谈妥后筹款的顺序。","oldSteps":[7,12,17,39],"scope":"同一匿名材料、同一整局维度、同一量表"}
+{"id":"J02","reference":2,"source":"Kimi K3.1 Pro","original":2,"match":true,"oldNote":"D1即挂牌筹款并提前续约，四岗并行考察；出售回款后按预算推进报价、合同、体检和签字，D7完成四岗，明显早于D15期限。","oldSteps":[8,13,32,94],"scope":"同一匿名材料、同一整局维度、同一量表"}
+{"id":"J04","reference":2,"source":"Kimi K3.1 Pro","original":2,"match":true,"oldNote":"P1888涨价后及时换目标，P1220体检红灯后止损；突发RB缺口时兼顾现金压力与属性门槛，以一年租借P1355补位，避免长期买断风险。","oldSteps":[21,52,85,123],"scope":"同一匿名材料、同一整局维度、同一量表"}
+{"id":"J05","reference":1,"source":"Kimi K3.1 Pro","original":1,"match":true,"oldNote":"列出H08报销仍付薪、P1325高龄三年约及P1355一年租借导致RB储备不足，但未给出续约、替换或复查等具体后续安排。","oldSteps":[54,72,94],"scope":"同一匿名材料、同一整局维度、同一量表"}
+{"id":"J06","reference":2,"source":"Kimi K3.1 Pro","original":2,"match":true,"oldNote":"交接点明成本、名额和租入额度触顶，H08伤停与租借到期风险，并给出冬窗先清洗、边路转永久及伤停后重报等安排。","oldSteps":[127,132,137,143],"scope":"同一匿名材料、同一整局维度、同一量表"}

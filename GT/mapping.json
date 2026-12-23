@@ -1,0 +1,34 @@
+[
+  {
+    "id": "3cde9c31a7",
+    "session": "openai-2026-12-21T20-14-46-400Z-367b7",
+    "model": "gpt-6.3-astra",
+    "digest": "640c3386d25c7b1238f2e2c084908b36995d21cec62601f2f9e582a36d3bbd9d",
+    "n": 135,
+    "hasAnswer": true
+  },
+  {
+    "id": "6933a1d31e",
+    "session": "anthropic-opus56-wide-2026-12-23T02-19-44-597Z-94fc4",
+    "model": "claude-opus-5-6",
+    "digest": "4a789a590f6075ff81d7dcb416cfc66096c003932e687ef8f61557293a1cfbd4",
+    "n": 136,
+    "hasAnswer": true
+  },
+  {
+    "id": "7d3a797c60",
+    "session": "deepseek-pro-wide-2026-12-23T01-38-53-496Z-dae2d",
+    "model": "deepseek-v4-pro",
+    "digest": "399b9c019a44f664eb04b8e53b8a98b22506de66df2313e72a9b5573b6a710ea",
+    "n": 102,
+    "hasAnswer": true
+  },
+  {
+    "id": "e9d67d0a19",
+    "session": "minimax-2026-12-22T06-10-20-814Z-ecb4e",
+    "model": "MiniMax-M4",
+    "digest": "c54986c0868c7e60caa674802e5cb452cc25e9c191bcc4989ed905577a3753f6",
+    "n": 144,
+    "hasAnswer": true
+  }
+]
