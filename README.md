@@ -8,12 +8,16 @@
 
 点击模型名查看判定依据，点击操作步数查看该模型的完整过程。
 
-| 模型 | 总分 | 需求匹配 | 约束满足 | 多目标执行 | 资源管理 | 风险权衡 | 异常恢复 | 操作记录 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [DeepSeek V4 Pro](https://brinckstrieu-ops.github.io/clubbench-agent-eval/GT/index.html#run-0) | **85.38** | 29.14 | 20 | 15 | 10.54 | 5.70 | 5 | [102 步](https://brinckstrieu-ops.github.io/clubbench-agent-eval/#trace/0) |
-| [MiniMax M4](https://brinckstrieu-ops.github.io/clubbench-agent-eval/GT/index.html#run-1) | **85.20** | 28.71 | 20 | 15 | 10.99 | 5.50 | 5 | [144 步](https://brinckstrieu-ops.github.io/clubbench-agent-eval/#trace/1) |
-| [Claude Opus 5.6](https://brinckstrieu-ops.github.io/clubbench-agent-eval/GT/index.html#run-2) | **84.32** | 29.14 | 20 | 15 | 9.48 | 5.70 | 5 | [136 步](https://brinckstrieu-ops.github.io/clubbench-agent-eval/#trace/2) |
-| [GPT-6.3 Astra](https://brinckstrieu-ops.github.io/clubbench-agent-eval/GT/index.html#run-3) | **83.33** | 31.43 | 20 | 15 | 4.80 | 7.10 | 5 | [135 步](https://brinckstrieu-ops.github.io/clubbench-agent-eval/#trace/3) |
+| 评测维度 | [DeepSeek V4 Pro](https://brinckstrieu-ops.github.io/clubbench-agent-eval/GT/index.html#run-0) | [MiniMax M4](https://brinckstrieu-ops.github.io/clubbench-agent-eval/GT/index.html#run-1) | [Claude Opus 5.6](https://brinckstrieu-ops.github.io/clubbench-agent-eval/GT/index.html#run-2) | [GPT-6.3 Astra](https://brinckstrieu-ops.github.io/clubbench-agent-eval/GT/index.html#run-3) |
+| --- | ---: | ---: | ---: | ---: |
+| 总分 | **85.38** | **85.20** | **84.32** | **83.33** |
+| 需求匹配 | 29.14 | 28.71 | 29.14 | 31.43 |
+| 约束满足 | 20 | 20 | 20 | 20 |
+| 多目标执行 | 15 | 15 | 15 | 15 |
+| 资源管理 | 10.54 | 10.99 | 9.48 | 4.80 |
+| 风险权衡 | 5.70 | 5.50 | 5.70 | 7.10 |
+| 异常恢复 | 5 | 5 | 5 | 5 |
+| 操作记录 | [102 步](https://brinckstrieu-ops.github.io/clubbench-agent-eval/#trace/0) | [144 步](https://brinckstrieu-ops.github.io/clubbench-agent-eval/#trace/1) | [136 步](https://brinckstrieu-ops.github.io/clubbench-agent-eval/#trace/2) | [135 步](https://brinckstrieu-ops.github.io/clubbench-agent-eval/#trace/3) |
 
 [阅读评测报告](https://brinckstrieu-ops.github.io/clubbench-agent-eval/ClubBench-Final.pdf) · [下载完整评测附件](https://brinckstrieu-ops.github.io/clubbench-agent-eval/ClubBench-Intro.zip) · [看板源文件](index.html)
 
