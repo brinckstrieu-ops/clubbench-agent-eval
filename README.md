@@ -19,7 +19,7 @@
 | 异常恢复 | 5 | 5 | 5 | 5 |
 | 操作记录 | [102 步](https://brinckstrieu-ops.github.io/clubbench-agent-eval/#trace/0) | [144 步](https://brinckstrieu-ops.github.io/clubbench-agent-eval/#trace/1) | [136 步](https://brinckstrieu-ops.github.io/clubbench-agent-eval/#trace/2) | [135 步](https://brinckstrieu-ops.github.io/clubbench-agent-eval/#trace/3) |
 
-[阅读评测报告](https://brinckstrieu-ops.github.io/clubbench-agent-eval/ClubBench-Final.pdf) · [下载完整评测附件](https://brinckstrieu-ops.github.io/clubbench-agent-eval/ClubBench-Intro.zip) · [看板源文件](index.html)
+[阅读评测报告](https://brinckstrieu-ops.github.io/clubbench-agent-eval/ClubBench-Final.pdf) · [下载完整评测附件](https://brinckstrieu-ops.github.io/clubbench-agent-eval/ClubBench-Intro.zip) · [看板源文件](index.html) · [评测改进与对照题评分细则](evaluation-design.md)
 
 ## 任务完成情况
 
